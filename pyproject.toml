@@ -1,7 +1,7 @@
 # https://setuptools.pypa.io/en/latest/userguide/pyproject_config.html
 [project]
 name = "autotools-language-server"
-version = "0.1.3"
+version = "0.1.4"
 description = "Language server for configure.ac"
 readme = "README.md"
 # type_a | type_b
@@ -14,7 +14,7 @@ dependencies = [
 ]
 
 [[project.authors]]
-name = "Wu, Zhenyu"
+name = "Wu Zhenyu"
 email = "wuzhenyu@ustc.edu"
 
 [project.urls]
@@ -32,7 +32,7 @@ dev = [
 ]
 
 [build-system]
-requires = ["uv_build<0.12"]
+requires = ["uv_build"]
 build-backend = "uv_build"
 
 [tool.coverage.report]
